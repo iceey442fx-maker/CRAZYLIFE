@@ -1,0 +1,2 @@
+CRAZYLIFE website/PWA edition
+Upload the contents of this folder to any static web host that supports HTTPS. Open the HTTPS URL in Chrome/Edge on Android or Safari on iPhone/iPad and use Install/Add to Home Screen. This folder is the browser/PWA edition, not an APK/IPA installer. The game currently loads Three.js from jsDelivr and therefore needs internet access on first load. To enable online multiplayer, deploy ../server (see project README) and enter its wss:// address in PLAY ONLINE.
